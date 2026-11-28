@@ -1,0 +1,33 @@
+{
+  "method": "full transition characteristic polynomial over the integers; exact rational comparisons",
+  "weights": [
+    "1/8",
+    "1/2",
+    "1",
+    "3"
+  ],
+  "nonempty_unlabelled_insertions_by_order": {
+    "2": 1,
+    "3": 3,
+    "4": 10,
+    "5": 33,
+    "6": 155,
+    "7": 1043
+  },
+  "distinct_insertions": 1245,
+  "cases": {
+    "star_cases": 21044,
+    "other_rooted_host_cases": 752
+  },
+  "star_case_signs": {
+    "decrease": 4142,
+    "tie": 74,
+    "increase": 16828
+  },
+  "unweighted_k7_clique_example_delta_by_core_edges": {
+    "1": "-21/116",
+    "2": "0",
+    "3": "21/124"
+  },
+  "status": "passed"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Sharp thresholds for Braess sets on pendant twins",
+  "description": "AI-assisted research note (v0.1, not peer reviewed) proving sharp thresholds for Braess edge sets on pendant twins in Kemeny's constant, accompanied by an exact integer-polynomial verification script over all 1,245 non-isomorphic nonempty insertion graphs on 2 to 7 vertices. Code is licensed under MIT; manuscript and documentation are licensed under CC BY 4.0.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Luke6B"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Kemeny's constant",
+    "Braess' paradox",
+    "spectral graph theory",
+    "random walks on graphs",
+    "pendant twins"
+  ],
+  "access_right": "open"
+}

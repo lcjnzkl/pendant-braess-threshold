@@ -1,0 +1,24 @@
+name: Verify and build paper
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install networkx==3.2.1 sympy==1.13.1 typst==0.14.7
+      - name: Run exact verification and compare against verification.json
+        run: |
+          python -c "import json, subprocess; out = json.loads(subprocess.check_output(['python', 'verify.py'], text=True)); ref = json.load(open('verification.json', encoding='utf-8')); assert out == ref, (out, ref); print('Verification output matches verification.json exactly.')"
+      - run: python build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preprint
+          path: paper.pdf

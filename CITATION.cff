@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or research note, please cite it as below."
+type: software
+title: "Sharp thresholds for Braess sets on pendant twins"
+version: "0.1.0"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/lcjnzkl/pendant-braess-threshold"
+authors:
+  - family-names: "Luke6B"
+keywords:
+  - Kemeny's constant
+  - Braess' paradox
+  - spectral graph theory
+  - random walks on graphs
+  - pendant twins
