@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software or research note, please cite it as below."
 type: software
 title: "Sharp thresholds for Braess sets on pendant twins"
-version: "0.1.0"
+version: "0.2.0"
 date-released: "2026-11-28"
-doi: "10.5281/zenodo.24625828"
+doi: "10.5281/zenodo.24625827"
 license: MIT
 repository-code: "https://github.com/lcjnzkl/pendant-braess-threshold"
 authors:
@@ -15,3 +15,5 @@ keywords:
   - spectral graph theory
   - random walks on graphs
   - pendant twins
+  - Lean 4
+  - formal verification
