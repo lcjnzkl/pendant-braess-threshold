@@ -4,6 +4,7 @@ type: software
 title: "Sharp thresholds for Braess sets on pendant twins"
 version: "0.1.0"
 date-released: "2026-11-28"
+doi: "10.5281/zenodo.24625828"
 license: MIT
 repository-code: "https://github.com/lcjnzkl/pendant-braess-threshold"
 authors:

@@ -12,7 +12,7 @@
   #text(size: 22pt, weight: "bold")[Sharp thresholds for Braess sets\
   on pendant twins]
 
-  Luke6B #h(0.6em) / #h(0.6em) Research note #h(0.6em) / #h(0.6em) 28 November 2026
+  #text(size: 10.5pt)[Luke6B #h(0.6em) / #h(0.6em) Research note #h(0.6em) / #h(0.6em) 28 November 2026 #h(0.6em) / #h(0.6em) #link("https://doi.org/10.5281/zenodo.24625828")[doi:10.5281/zenodo.24625828]]
 ]
 
 #block(inset: (x: 12pt))[
